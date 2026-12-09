@@ -1,0 +1,38 @@
+{
+  "msc": [
+    {"prefixo":"6212","bloco":"Receitas","natureza":"C","descricao":"Receita realizada"},
+    {"prefixo":"6213","bloco":"Receitas","natureza":"C","descricao":"Deduções da receita realizada","evento":"Deduções"},
+    {"prefixo":"6221301","bloco":"Empenhos","natureza":"C","descricao":"Crédito empenhado a liquidar"},
+    {"prefixo":"6221302","bloco":"Empenhos","natureza":"C","descricao":"Crédito empenhado em liquidação"},
+    {"prefixo":"6221303","bloco":"Empenhos","natureza":"C","descricao":"Crédito empenhado liquidado a pagar"},
+    {"prefixo":"6221303","bloco":"Liquidações","natureza":"C","descricao":"Crédito empenhado liquidado a pagar"},
+    {"prefixo":"6221304","bloco":"Empenhos","natureza":"C","descricao":"Crédito empenhado liquidado pago"},
+    {"prefixo":"6221304","bloco":"Liquidações","natureza":"C","descricao":"Crédito empenhado liquidado pago"},
+    {"prefixo":"6221304","bloco":"Pagamentos","natureza":"C","descricao":"Crédito empenhado liquidado pago"},
+    {"prefixo":"531100","bloco":"Restos a Pagar","natureza":"D","descricao":"Inscrição de restos a pagar não processados","evento":"Inscritos","tipo_rp":"Não processados"},
+    {"prefixo":"532100","bloco":"Restos a Pagar","natureza":"D","descricao":"Inscrição de restos a pagar processados","evento":"Inscritos","tipo_rp":"Processados"}
+  ],
+  "rreo": [
+    {"anexo":"rreo_anexo_01","coluna":"no_bimestre_b","conta":"totalreceitas","bloco":"Receitas"},
+    {"anexo":"rreo_anexo_01","coluna":"despesas_empenhadas_no_bimestre","conta":"totaldespesas","bloco":"Empenhos"},
+    {"anexo":"rreo_anexo_01","coluna":"despesas_liquidadas_no_bimestre","conta":"totaldespesas","bloco":"Liquidações"},
+    {"anexo":"rreo_anexo_01","coluna":"despesas_pagas_ate_o_bimestre_j","conta":"totaldespesas","bloco":"Pagamentos"},
+    {"anexo":"rreo_anexo_07","coluna":"saldo_total_l_e_k","conta":"saldototal","rotulo_conta":"total_iii_i_ii","bloco":"Restos a Pagar","evento":"Saldo informado"},
+    {"anexo":"rreo_anexo_07","coluna":".*","conta":"restosapagar(?:processadosenaoprocessadosliquidados|naoprocessados)inscritosemexercicios?(?:anteriores|anterior)","bloco":"Restos a Pagar","evento":"Inscritos anteriormente"},
+    {"anexo":"rreo_anexo_07","coluna":".*","conta":"restosapagar(?:processadosenaoprocessadosliquidados|naoprocessados)liquidados","bloco":"Restos a Pagar","evento":"Liquidados"},
+    {"anexo":"rreo_anexo_07","coluna":".*","conta":"restosapagar(?:processadosenaoprocessadosliquidados|naoprocessados)pagos","bloco":"Restos a Pagar","evento":"Pagos"},
+    {"anexo":"rreo_anexo_07","coluna":".*","conta":"restosapagar(?:processadosenaoprocessadosliquidados|naoprocessados)cancelados","bloco":"Restos a Pagar","evento":"Cancelados"}
+  ],
+  "dca": [
+    {"anexo":"dca_anexo_i_c","coluna":"receitas_brutas_realizadas","conta":"totalreceitas","bloco":"Receitas"},
+    {"anexo":"dca_anexo_i_c","coluna":"deducoes_fundeb","conta":"totalreceitas","bloco":"Receitas","evento":"Dedução FUNDEB","sinal":-1},
+    {"anexo":"dca_anexo_i_d","coluna":"despesas_empenhadas","conta":"totaldespesas","bloco":"Empenhos"},
+    {"anexo":"dca_anexo_i_d","coluna":"despesas_liquidadas","conta":"totaldespesas","bloco":"Liquidações"},
+    {"anexo":"dca_anexo_i_d","coluna":"despesas_pagas","conta":"totaldespesas","bloco":"Pagamentos"},
+    {"anexo":"dca_anexo_i_d","coluna":"inscricao_de_restos_a_pagar_(?:nao_)?processados","conta":"totaldespesas","bloco":"Restos a Pagar","evento":"Inscritos"},
+    {"anexo":"dca_anexo_i_f","coluna":"restos_a_pagar_(?:nao_)?processados_inscritos_em_.*","conta":"totaldespesas","bloco":"Restos a Pagar","evento":"Inscritos anteriormente"},
+    {"anexo":"dca_anexo_i_f","coluna":"restos_a_pagar_(?:nao_)?processados_liquidados","conta":"totaldespesas","bloco":"Restos a Pagar","evento":"Liquidados"},
+    {"anexo":"dca_anexo_i_f","coluna":"restos_a_pagar_(?:nao_)?processados_pagos","conta":"totaldespesas","bloco":"Restos a Pagar","evento":"Pagos"},
+    {"anexo":"dca_anexo_i_f","coluna":"restos_a_pagar_(?:nao_)?processados_cancelados","conta":"totaldespesas","bloco":"Restos a Pagar","evento":"Cancelados"}
+  ]
+}
