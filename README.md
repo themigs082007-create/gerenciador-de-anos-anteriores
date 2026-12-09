@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Conciliação Contábil Municipal
 
 Aplicação local para consultar e exportar as prestações de contas do AUDESP e do SICONFI e confrontá-las com uma base ERP. O município inicial é Santos/SP, IBGE `3548500`, slug `santos`, exercício 2025. Município e exercício podem ser alterados no cabeçalho.
@@ -113,3 +114,7 @@ As rotas novas estão documentadas no Swagger em `/api/layouts`, `/api/conciliac
 ## Testes
 
 No Windows, execute `.\.venv\Scripts\python.exe -m pytest -q`. No Linux ou macOS, use `.venv/bin/python -m pytest -q`. Execute `npm --prefix frontend run build` para verificar tipos TypeScript e compilar os arquivos estáticos.
+=======
+# gerenciador-de-anos-anteriores
+///
+>>>>>>> 9cf249156875dba055c6b0255b5c8b20eafe4d14
